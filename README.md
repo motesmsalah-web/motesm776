@@ -10,7 +10,7 @@ notepad D:\ngrok\ngrok.yml
 
 version: 3
 agent:
-  authtoken: YOUR_AUTHTOKEN
+  authtoken: 3E0BtKeLSWCQbdGCd8E00zKRABj_2gnw4YpN3ENLoJ5UQtqvH
   web_addr: false
 
 
